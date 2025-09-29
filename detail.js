@@ -1,0 +1,1 @@
+// detail JS placeholder
